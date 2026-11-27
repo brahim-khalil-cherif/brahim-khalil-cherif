@@ -33,7 +33,7 @@
 
 I'm a **third-year Embedded Systems student at ISET Charguia** (2024 – 2027) with a strong passion for the **Internet of Things**. I enjoy designing connected systems, from microcontroller programming and data acquisition to wireless communication and real-time monitoring.
 
-I earned my **Baccalaureate in Informatique in 2024** at Lycée Attarine, Ariana. My goal is to become an **IoT Engineer**.
+I earned my **Baccalaureate in 2024** at Lycée Attarine, Ariana. My goal is to become an **IoT Engineer**.
 
 ---
 
